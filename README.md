@@ -2,7 +2,7 @@
 
 # The 94% problem
 
-My entry for the Zerve.ai Analytics Hackathon 2026, by Muhammad Bilal. 94% of Zerve users are gone within 7 days, so I looked for what the other 6% did differently.
+My entry for the Zerve.ai Analytics Hackathon, by Muhammad Bilal. 94% of Zerve users are gone within 7 days, so I looked for what the other 6% did differently.
 
 <p>
   <a href="https://mi-bilal.github.io/zerve-user-retention/"><img src="https://img.shields.io/badge/Live_site-FFD400?style=for-the-badge" alt="Live site"></a>
