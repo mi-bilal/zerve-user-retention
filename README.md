@@ -24,13 +24,13 @@ These are patterns, not proof of cause. What I'd test next is a guided first run
 
 409,287 events from 4,774 users, September to December 2025. "Stayed 7 days" means a user's last event came at least 7 days after their first.
 
-The data file `user_retention.parquet` was given to hackathon participants and is **not in this repo**.
+The data file [`user_retention.parquet`](user_retention.parquet) was given to hackathon participants and is included here.
 
 ## Run it
 
-In Colab, upload the data file in the folder panel, then Runtime, Run all.
+In Colab, download the data file from this repo, upload it in the folder panel, then Runtime, Run all.
 
-Locally, put the data file in the cloned folder:
+Locally, the data comes with the clone:
 
 ```bash
 git clone https://github.com/mi-bilal/zerve-user-retention.git
